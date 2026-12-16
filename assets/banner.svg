@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="200" viewBox="0 0 840 200" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Prot0nX — Full-Stack and Desktop Software Developer</title>
+  <desc id="banner-desc">Tokyo Night themed profile banner for Prot0nX featuring JS, Python, Rust, and Persian/RTL open-source engineering.</desc>
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141622" />
+      <stop offset="55%" stop-color="#1a1b27" />
+      <stop offset="100%" stop-color="#1f2335" />
+    </linearGradient>
+    <linearGradient id="accent-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7" />
+      <stop offset="50%" stop-color="#2ac3de" />
+      <stop offset="100%" stop-color="#bb9af7" />
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#292e42" stroke-width="0.75" opacity="0.55" />
+    </pattern>
+  </defs>
+
+  <rect width="840" height="200" rx="12" fill="url(#bg-grad)" />
+  <rect width="840" height="200" rx="12" fill="url(#grid)" />
+  <rect x="0.5" y="0.5" width="839" height="199" rx="11.5" fill="none" stroke="#292e42" stroke-width="1" />
+
+  <!-- Top accent bar -->
+  <rect x="28" y="24" width="72" height="4" rx="2" fill="url(#accent-line)" />
+
+  <!-- Terminal badge top-right -->
+  <g transform="translate(650, 22)">
+    <rect width="162" height="26" rx="6" fill="#161824" stroke="#292e42" stroke-width="1" />
+    <circle cx="14" cy="13" r="3.5" fill="#f7768e" />
+    <circle cx="26" cy="13" r="3.5" fill="#e0af68" />
+    <circle cx="38" cy="13" r="3.5" fill="#9ece6a" />
+    <text x="52" y="17" fill="#a9b1d6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">~/prot0nx</text>
+  </g>
+
+  <!-- Main Heading -->
+  <text x="28" y="84" fill="#c0caf5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-0.8">Prot0nX</text>
+
+  <!-- Subtitle -->
+  <text x="28" y="118" fill="#7aa2f7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600">Full-Stack &amp; Desktop Software Developer</text>
+
+  <!-- Focus line -->
+  <text x="28" y="146" fill="#9aa5ce" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Open-source web, desktop &amp; AI tools · Persian/RTL localization engineering</text>
+
+  <!-- Bottom tech pills -->
+  <g transform="translate(28, 162)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">
+    <rect x="0" y="0" width="94" height="22" rx="5" fill="#24283b" stroke="#3b4261" stroke-width="1" />
+    <text x="47" y="15" text-anchor="middle" fill="#e0af68">JavaScript</text>
+
+    <rect x="104" y="0" width="70" height="22" rx="5" fill="#24283b" stroke="#3b4261" stroke-width="1" />
+    <text x="139" y="15" text-anchor="middle" fill="#7aa2f7">Python</text>
+
+    <rect x="184" y="0" width="56" height="22" rx="5" fill="#24283b" stroke="#3b4261" stroke-width="1" />
+    <text x="212" y="15" text-anchor="middle" fill="#f7768e">Rust</text>
+
+    <rect x="250" y="0" width="128" height="22" rx="5" fill="#24283b" stroke="#3b4261" stroke-width="1" />
+    <text x="314" y="15" text-anchor="middle" fill="#2ac3de">Desktop &amp; Web</text>
+
+    <rect x="388" y="0" width="122" height="22" rx="5" fill="#24283b" stroke="#3b4261" stroke-width="1" />
+    <text x="449" y="15" text-anchor="middle" fill="#bb9af7">Persian / RTL</text>
+  </g>
+</svg>
