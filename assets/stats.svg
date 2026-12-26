@@ -12,38 +12,38 @@
     <text x="122" y="84" fill="#7aa2f7" font-size="19" font-weight="700">8</text>
 
     <text x="220" y="64" fill="#9aa5ce" font-size="11.5">Contributions</text>
-    <text x="220" y="84" fill="#2ac3de" font-size="19" font-weight="700">126</text>
+    <text x="220" y="84" fill="#2ac3de" font-size="19" font-weight="700">127</text>
 
     <text x="318" y="64" fill="#9aa5ce" font-size="11.5">Streak (Best)</text>
-    <text x="318" y="84" fill="#9ece6a" font-size="19" font-weight="700">0d <tspan fill="#565f89" font-size="12" font-weight="500">(4d)</tspan></text>
+    <text x="318" y="84" fill="#9ece6a" font-size="19" font-weight="700">1d <tspan fill="#565f89" font-size="12" font-weight="500">(4d)</tspan></text>
   </g>
 
   <line x1="24" y1="104" x2="380" y2="104" stroke="#292e42" stroke-width="1" />
-  <text x="24" y="124" fill="#9aa5ce" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Top Languages · 104 commits this year</text>
+  <text x="24" y="124" fill="#9aa5ce" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Top Languages · 105 commits this year</text>
 
   <clipPath id="lang-bar-clip">
     <rect x="24" y="136" width="356" height="8" rx="4" />
   </clipPath>
   <g clip-path="url(#lang-bar-clip)">
     <rect x="24" y="136" width="356" height="8" fill="#24283b" />
-    <rect x="24" y="136" width="155" height="8" fill="#f1e05a" />
-    <rect x="179" y="136" width="71" height="8" fill="#3178c6" />
-    <rect x="250" y="136" width="46" height="8" fill="#3572A5" />
-    <rect x="296" y="136" width="37" height="8" fill="#dea584" />
-    <rect x="333" y="136" width="47" height="8" fill="#663399" />
+    <rect x="24" y="136" width="147" height="8" fill="#f1e05a" />
+    <rect x="171" y="136" width="77" height="8" fill="#3178c6" />
+    <rect x="248" y="136" width="44" height="8" fill="#3572A5" />
+    <rect x="292" y="136" width="43" height="8" fill="#dea584" />
+    <rect x="335" y="136" width="45" height="8" fill="#663399" />
   </g>
 
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
     
     <circle cx="29" cy="162" r="4.5" fill="#f1e05a" />
-    <text x="40" y="166" fill="#c0caf5" font-size="11.5" font-weight="600">JavaScript <tspan fill="#7982a9" font-weight="400">43.4%</tspan></text>
+    <text x="40" y="166" fill="#c0caf5" font-size="11.5" font-weight="600">JavaScript <tspan fill="#7982a9" font-weight="400">41.2%</tspan></text>
     <circle cx="214" cy="162" r="4.5" fill="#3178c6" />
-    <text x="225" y="166" fill="#c0caf5" font-size="11.5" font-weight="600">TypeScript <tspan fill="#7982a9" font-weight="400">20.0%</tspan></text>
+    <text x="225" y="166" fill="#c0caf5" font-size="11.5" font-weight="600">TypeScript <tspan fill="#7982a9" font-weight="400">21.8%</tspan></text>
     <circle cx="29" cy="182" r="4.5" fill="#3572A5" />
-    <text x="40" y="186" fill="#c0caf5" font-size="11.5" font-weight="600">Python <tspan fill="#7982a9" font-weight="400">12.9%</tspan></text>
+    <text x="40" y="186" fill="#c0caf5" font-size="11.5" font-weight="600">Python <tspan fill="#7982a9" font-weight="400">12.3%</tspan></text>
     <circle cx="214" cy="182" r="4.5" fill="#dea584" />
-    <text x="225" y="186" fill="#c0caf5" font-size="11.5" font-weight="600">Rust <tspan fill="#7982a9" font-weight="400">10.4%</tspan></text>
+    <text x="225" y="186" fill="#c0caf5" font-size="11.5" font-weight="600">Rust <tspan fill="#7982a9" font-weight="400">12.1%</tspan></text>
     <circle cx="29" cy="202" r="4.5" fill="#663399" />
-    <text x="40" y="206" fill="#c0caf5" font-size="11.5" font-weight="600">CSS <tspan fill="#7982a9" font-weight="400">4.4%</tspan></text>
+    <text x="40" y="206" fill="#c0caf5" font-size="11.5" font-weight="600">CSS <tspan fill="#7982a9" font-weight="400">4.2%</tspan></text>
   </g>
 </svg>
